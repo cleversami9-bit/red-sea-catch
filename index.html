@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=ecdfa494-d3e1-41d3-ab8c-3c15a55eef32
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Sea Catch — Seafood Grill in Aqaba</title>
+<meta name="description" content="Charcoal-grilled fish, prawns and mezze on the Aqaba waterfront. Fresh catch landed daily, family recipes, sea-view terrace.">
+<meta property="og:title" content="Red Sea Catch — Seafood Grill in Aqaba">
+<meta property="og:description" content="Fresh catch landed daily. Charcoal grill. Sea-view terrace in Aqaba.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2a33'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23e2603f' font-family='Georgia'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#08171d;--deep:#0e2a33;--sea:#14454f;--sand:#f5efe5;--coral:#e2603f;--gold:#c9a227;--muted:#9fb3b8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--sand);background:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.08}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.topbar{background:var(--deep);border-bottom:1px solid rgba(255,255,255,.07);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(8,23,29,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.07)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:20px}
+.brand b{font-family:'Cormorant Garamond',serif;font-size:21px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.brand small{display:block;font-size:10px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;margin-top:2px}
+nav.links{display:flex;gap:30px;font-size:13.5px;letter-spacing:.06em;color:#d6e2e5}
+nav.links a:hover{color:var(--coral)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-size:13.5px;font-weight:500;letter-spacing:.03em;transition:.25s;border:1px solid transparent}
+.btn-solid{background:var(--coral);color:#fff}
+.btn-solid:hover{background:#c94e2f;transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(245,239,229,.35);color:var(--sand)}
+.btn-ghost:hover{border-color:var(--sand);background:rgba(245,239,229,.06)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,18,23,.94) 0%,rgba(6,18,23,.72) 46%,rgba(6,18,23,.25) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:96px 0}
+.eyebrow{font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7vw,88px);max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--coral)}
+.hero p.lead{margin:26px 0 34px;max-width:46ch;font-size:17px;line-height:1.7;color:#cfe0e3;font-weight:300}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;margin-top:34px;padding:9px 16px;border:1px solid rgba(201,162,39,.45);border-radius:999px;font-size:12.5px;letter-spacing:.08em;color:#e8dcc4}
+.dot{width:7px;height:7px;border-radius:50%;background:#5fbf7a;box-shadow:0 0 0 4px rgba(95,191,122,.15)}
+.facts{border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);background:var(--deep)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.fact{padding:30px 28px;border-right:1px solid rgba(255,255,255,.07)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;margin-bottom:6px;color:#f0e7d8}
+.fact span{font-size:13.5px;color:var(--muted);line-height:1.6}
+section{padding:96px 0}
+.about .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.about img{border-radius:4px;aspect-ratio:4/3.4;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+h2.section-title{font-size:clamp(34px,4.4vw,52px);margin-bottom:22px}
+h2.section-title em{font-style:italic;color:var(--coral)}
+.about p{color:#c4d3d7;line-height:1.85;font-weight:300;margin-bottom:18px}
+.sign{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--gold);margin-top:26px}
+.menu{background:linear-gradient(180deg,var(--deep),#0a2028)}
+.menu .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:52px;flex-wrap:wrap}
+.menu .head p{color:var(--muted);max-width:40ch;line-height:1.7;font-size:14.5px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px 64px}
+.item{display:flex;justify-content:space-between;gap:18px;padding:17px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
+.item h3{font-size:20px;font-weight:600}
+.item p{font-size:13px;color:var(--muted);margin-top:5px;font-weight:300;line-height:1.55;max-width:38ch}
+.price{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);white-space:nowrap}
+.tag{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);margin-left:8px;vertical-align:middle}
+.gallery .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px;margin-top:44px}
+.gallery .grid a{overflow:hidden;border-radius:3px;position:relative}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.gallery a:hover img{transform:scale(1.07)}
+.g1{grid-column:span 2;grid-row:span 2}
+.reviews{background:var(--ink)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.rev{border:1px solid rgba(255,255,255,.09);border-radius:4px;padding:30px;background:rgba(255,255,255,.02)}
+.stars{color:var(--gold);letter-spacing:3px;font-size:13px;margin-bottom:16px}
+.rev p{font-family:'Cormorant Garamond',serif;font-size:20px;line-height:1.55;color:#e9e0d0}
+.rev span{display:block;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.visit{background:var(--deep)}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.hours{list-style:none;margin-top:26px}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14.5px;color:#cfe0e3}
+.hours li b{font-weight:500;color:#f0e7d8}
+.visit .card{border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:34px;background:rgba(255,255,255,.025)}
+.visit .card p{color:var(--muted);line-height:1.8;font-size:14.5px;margin-bottom:8px}
+footer{padding:44px 0;border-top:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .about .grid,.visit .grid,.rev-grid,.cols{grid-template-columns:1fr;gap:34px}
+ .facts .wrap{grid-template-columns:1fr}
+ .fact{border-right:0;border-bottom:1px solid rgba(255,255,255,.07)}
+ nav.links{display:none}
+ .gallery .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+ .hero{min-height:78vh}
+ .hero .wrap{padding:70px 0}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Aqaba &middot; South Beach Road</span><span>Open daily &middot; 12:00 &ndash; 23:00</span></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark">R</span>
+      <span><b>Red Sea Catch</b><small>Seafood Grill</small></span>
+    </a>
+    <nav class="links">
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-solid" href="https://wa.me/962790000000?text=Hello%20Red%20Sea%20Catch%2C%20I%27d%20like%20to%20book%20a%20table">Book on WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="bg" src="img/hero.jpg" alt="Fish grilling over charcoal at Red Sea Catch">
+  <div class="wrap">
+    <div class="eyebrow">Aqaba &middot; Since 1998</div>
+    <h1>The catch, straight <em>off the boat</em>.</h1>
+    <p class="lead">Fish landed at Aqaba harbour each morning, seasoned with our family's spice mix and grilled over charcoal. Sit on the terrace, watch the Red Sea, and eat what the boats brought in today.</p>
+    <div class="cta">
+      <a class="btn btn-solid" href="https://wa.me/962790000000?text=Hello%20Red%20Sea%20Catch%2C%20I%27d%20like%20to%20book%20a%20table">Reserve a table</a>
+      <a class="btn btn-ghost" href="#menu">See the menu</a>
+    </div>
+    <div class="chip"><span class="dot"></span> Today's catch: sea bass, red mullet, prawns</div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><b>Landed this morning</b><span>Bought directly from the Aqaba fishing boats, never frozen.</span></div>
+    <div class="fact"><b>Charcoal grill</b><span>Whole fish, prawns and kebabs over open fire, the way Aqaba has always done it.</span></div>
+    <div class="fact"><b>Sea-view terrace</b><span>Thirty seats outside, facing the water and the Saudi mountains at sunset.</span></div>
+  </div>
+</div>
+
+<section class="about" id="story">
+  <div class="wrap grid">
+    <img class="reveal" src="img/about.jpg" alt="A seafood platter served at Red Sea Catch">
+    <div class="reveal">
+      <div class="eyebrow">Our Story</div>
+      <h2 class="section-title">Three generations on <em>the same shore</em></h2>
+      <p>Our grandfather sold fish from a wooden cart on this road in 1962. The cart became a small kitchen, the kitchen became this terrace, and the recipe for our spice mix has not changed once.</p>
+      <p>We buy from the same families every morning. Whatever the sea gives us is what we cook: if the mullet is good, mullet is on the menu. Nothing is frozen, nothing is imported, and the bread is baked downstairs before the doors open.</p>
+      <p class="sign">&mdash; The Al-Sayed family</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">The Menu</div>
+        <h2 class="section-title">From the <em>charcoal</em></h2>
+      </div>
+      <p>Prices in Jordanian dinars. Fish is sold by weight and priced per plate of 400g &mdash; ask the waiter what came in this morning.</p>
+    </div>
+    <div class="cols">
+      <div class="item"><div><h3>Whole grilled sea bass</h3><p>Charcoal grilled, olive oil, lemon, our house spice mix.</p></div><div class="price">12.5</div></div>
+      <div class="item"><div><h3>Red mullet</h3><p>Three fish, salt-baked or grilled. Aqaba classic.</p></div><div class="price">10.0</div></div>
+      <div class="item"><div><h3>Charcoal prawns <span class="tag">Popular</span></h3><p>Half kilo, garlic butter, chilli, grilled on skewers.</p></div><div class="price">14.0</div></div>
+      <div class="item"><div><h3>Mixed seafood platter</h3><p>Fish, prawns, calamari and mussels for two.</p></div><div class="price">24.0</div></div>
+      <div class="item"><div><h3>Sayadieh</h3><p>Spiced rice cooked in fish stock, fried fish on top.</p></div><div class="price">9.5</div></div>
+      <div class="item"><div><h3>Calamari</h3><p>Lightly floured, flash fried, tartare sauce.</p></div><div class="price">8.0</div></div>
+      <div class="item"><div><h3>Mezze &amp; salads</h3><p>Hummus, mutabbal, tabbouleh, fattoush, olives.</p></div><div class="price">2.5</div></div>
+      <div class="item"><div><h3>Shrimp sayadieh</h3><p>Our newest dish: rice, shrimp, saffron, toasted nuts.</p></div><div class="price">11.0</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="eyebrow">Gallery</div>
+    <h2 class="section-title">What lands on <em>the table</em></h2>
+    <div class="grid">
+      <a class="g1" href="#gallery"><img class="reveal" src="img/g1.jpg" alt="Plate of grilled prawns"></a>
+      <a href="#gallery"><img class="reveal" src="img/g2.jpg" alt="Fresh prawns on ice"></a>
+      <a href="#gallery"><img class="reveal" src="img/g3.jpg" alt="Oysters with lemon"></a>
+      <a href="#gallery"><img class="reveal" src="img/g4.jpg" alt="Grilled fish fillet"></a>
+      <a href="#gallery"><img class="reveal" src="img/g5.jpg" alt="Stuffed fish rolls"></a>
+      <a href="#gallery"><img class="reveal" src="img/g6.jpg" alt="Fish on the charcoal grill"></a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="eyebrow">Guests</div>
+    <h2 class="section-title">What people <em>say</em></h2>
+    <div class="rev-grid">
+      <div class="rev reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;We ate here twice in three days. The sea bass is the best I have had anywhere in Jordan.&rdquo;</p><span>Marta &middot; Poland</span></div>
+      <div class="rev reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They brought the fish to the table before cooking it. That tells you everything.&rdquo;</p><span>Daniel &middot; Germany</span></div>
+      <div class="rev reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Sitting outside with the water in front of you and a plate of prawns. Perfect evening.&rdquo;</p><span>Sara &middot; Amman</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Visit us</div>
+      <h2 class="section-title">Find us on <em>the shore</em></h2>
+      <ul class="hours">
+        <li><b>Saturday &ndash; Thursday</b><span>12:00 &ndash; 23:00</span></li>
+        <li><b>Friday</b><span>13:00 &ndash; 00:00</span></li>
+        <li><b>Kitchen closes</b><span>30 minutes before</span></li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <p><strong style="color:#f0e7d8">Address</strong><br>South Beach Road, opposite the marina<br>Aqaba 77110, Jordan</p>
+      <p><strong style="color:#f0e7d8">Phone &amp; WhatsApp</strong><br>+962 79 000 0000</p>
+      <p><strong style="color:#f0e7d8">Parking</strong><br>Free parking behind the terrace</p>
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-solid" href="https://wa.me/962790000000?text=Hello%20Red%20Sea%20Catch%2C%20I%27d%20like%20to%20book%20a%20table">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=South+Beach+Road+Aqaba" target="_blank" rel="noopener">Open in Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Red Sea Catch &middot; Aqaba, Jordan</span>
+    <span>Demo website designed by Jason Sami &middot; placeholder number</span>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4*60)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="ecdfa494-d3e1-41d3-ab8c-3c15a55eef32" data-app-host="app.netlify.com" data-account-tier="free"></script>
